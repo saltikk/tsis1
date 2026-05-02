@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Ali",
+        "email": "ali@gmail.com",
+        "birthday": "2005-05-10",
+        "group": "Work",
+        "phones": [
+            {
+                "number": "77777777777",
+                "type": "mobile"
+            }
+        ]
+    }
+]
